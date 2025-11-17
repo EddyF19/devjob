@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="red">
+
+  <!--OPEN GRAPH-->
+  <meta property="og:title" content="Portafolio Eddy Jimenez">
+  <meta property="og:description" content="Portafolio de Eddy Jimenez, +15 años de experiencia">
+
+
+  <link rel="icon" type="image/jpg" href="">
+
+
+  <title>Portafolio Eddy Jimenez - Ingeniero de Software con 15 años de experiencia</title>
+</head>
+
+<body style="width: 100%; background-image: url(./tesla-model-y.png); aspect-ratio: 1887/573;">
+
+  <header>
+    <h1>Portafolio Eddy Jimenez</h1>
+
+    <nav>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+
+
+    </nav>
+  </header>
+
+  <iframe style="width: 100%; aspect-ratio: 16/9;" src="https://www.youtube.com/embed/zR3QgUCCefc?list=RDzR3QgUCCefc" title="My Promised Land- Josiah Queen (Official Audio)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  <video controls src="https://www.youtube.com/watch?v=zR3QgUCCefc&list=RDzR3QgUCCefc&start_radio=1"></video>
+
+  <main>
+    <p>2 año de experiencia como <strong>Ingeniero de Software</strong> </p>
+
+    <h2 id="experiencia">experiencia</h2>
+
+    <ul>
+      <li class="list-item">RoboTeam - 2022</li>
+      <li class="list-item">Hubil - 2020</li>
+      <li class="list-item">Nacencia - 2015</li>
+    </ul>
+
+    <img id="photo-image" title="Foto de Eddy" width="200px" height="200px"
+      src="https://pbs.twimg.com/profile_images/899744415639416832/_zY5tjY__400x400.jpg"
+      alt="Una fotografía de Eddy Jimenez en un aúto." />
+
+    <h2 id="proyectos">Proyectos realizados</h2>
+
+    <aside>
+      <header>
+        <h3>Mis tecnologías favoritas</h3>
+      </header>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Node.Js</li>
+      </ol>
+    </aside>
+
+    <section>
+      <article>
+        <header>
+          <h4>Pagina de tesla</h4>
+        </header>
+        <img style="width: 100%; aspect-ratio: 1887/573;" src="./tesla-model-y.png" alt="">
+
+        <p>
+          Desarrollo de un sitio web Corporativo con una interfaz amigable y moderna
+        </p>
+        <footer>
+          <small>tecnologías utilizadas: HTML, CSS, JavaScript</small>
+        </footer>
+      </article>
+
+      <article>
+        <header>
+          <h4>Aplicación Web de E-commerce</h4>
+        </header>
+        <p>
+          Creación de una plataforma de comercio electrónico para una tienda local.
+        </p>
+        <footer>
+          <small>tecnologías utilizadas: React, Node.js, MongoDB</small>
+        </footer>
+      </article>
+
+      <article>
+        <header>
+          <h4>Aplicación Móvil de Rastreo de Fitness</h4>
+        </header>
+        <p>
+          Creación de una plataforma de comercio electrónico para una tienda local.
+        </p>
+        <footer>
+          <small>tecnologías utilizadas: React, Node.js, MongoDB</small>
+        </footer>
+      </article>
+    </section>
+
+    <section>
+      <h2>Preguntas frecuentes</h2>
+
+      <details open>
+        <summary>Donde has estudiado?</summary>
+        <p>Estudie en la universidad de villanova una Ingeniería de Informática durante 5 años</p>
+      </details>
+
+      <details>
+        <summary>Cuales son tus hobbies?</summary>
+        <p>Me gusta mucho ir a lugares nuevos y hacer deportes extremos. Leer la biblia, ir a la iglesia.</p>
+      </details>
+
+    </section>
+
+    <!--FORM-->
+    <section>
+      <h2>Formulario de contacto</h2>
+
+      <form method="post" action="">
+        <fieldset>
+          <legend>Información personal</legend>
+
+          <label>Nombre:
+            <input required type="text" name="name" placeholder="Eddy Jimenez">
+          </label>
+
+          <label>Email:
+            <input required type="email" name="email" placeholder="xxx@gmail.com">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Información adicional</legend>
+          <label>Teléfono
+            <input required type="tel" name="telefono" placeholder="809-254-5456">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Otros</legend>
+
+          <div>
+            <label for="why">Por qué quieres contactarnos?</label>
+            <select name="why" id="id">
+              <option value="1">Trabajo</option>
+              <option value="2">Duda</option>
+              <option value="3">Más Información</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="terms">Acepta los términos?</label>
+            <input required type="checkbox" name="terms" id="terms">
+          </div>
+        </fieldset>
+
+        <input type="submit" value="Enviar contacto">
+
+        <div>
+          <datalist id="languages">
+            <option value="JavaScript"></option>
+            <option value="Python"></option>
+            <option value="Java"></option>
+            <option value="C#"></option>
+          </datalist>
+
+          <label>Con que lenguaje quieres que te ayude
+
+            <input list="languages" name="languages">
+          </label>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <small>Copyright c 2023 - El portfolio más bello del mundo</small>
+  </footer>
+</body>
+
+</html>
